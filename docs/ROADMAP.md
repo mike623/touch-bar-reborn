@@ -8,16 +8,23 @@
 - [ ] Confirm minimal app launches on target macOS.
 - [ ] Decide app name/bundle id.
 
-## Milestone 1: native strip MVP
+## Milestone 1: permission-free native strip MVP
 
 - [ ] Menu bar app.
-- [ ] Borderless strip window.
-- [ ] Top/bottom dock positioning.
+- [ ] Borderless non-activating strip window.
+- [ ] Top/bottom dock positioning on the main display.
 - [ ] Toggle from menu bar.
-- [ ] Global keyboard shortcut.
-- [ ] Static JSON config.
+- [ ] Global hotkey via Carbon `RegisterEventHotKey`.
+- [ ] Static JSON config in Application Support.
+- [ ] Reveal Config in Finder menu item.
+- [ ] Reload Config menu item.
 - [ ] Render buttons from config.
-- [ ] Execute URL/app/snippet actions.
+- [ ] Execute permission-free actions:
+  - [ ] open URL
+  - [ ] launch app by bundle identifier
+- [ ] Switch profiles by foreground app bundle id.
+
+Deferred out of this milestone: shell commands, keyboard-shortcut injection, global text insertion, dictionary autocomplete, and full settings UI.
 
 Verification:
 

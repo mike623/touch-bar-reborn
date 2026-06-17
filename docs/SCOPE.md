@@ -21,28 +21,34 @@ A native macOS floating command strip inspired by Touch Bar, focused on app-awar
 
 ## MVP: v0.1
 
+The MVP should stay permission-free and useful without private APIs. The strongest first wedge is app-aware command profiles, not autocomplete or legacy mirroring.
+
 ### Must have
 
 - Menu bar app with show/hide toggle.
 - Borderless floating strip window.
 - Dock top/bottom preference.
-- All-Spaces/stationary behavior where macOS allows it.
-- Configurable buttons in a local JSON file.
+- All-Spaces/stationary behavior as best-effort only; single main display is acceptable for v0.1.
+- Configurable buttons in a local JSON file in Application Support.
+- Reveal Config and Reload Config menu actions.
 - Action types:
   - open URL
   - launch app by bundle identifier
-  - run keyboard shortcut
-  - paste snippet
-  - run shell command, with user opt-in warning
-- App profile matching by foreground app bundle id.
-- Basic text suggestion strip:
-  - manual snippets/fallback phrases
-  - dictionary/spell correction spike
-  - explicit Accessibility permission explanation before any global text insertion
+- App profile matching by foreground app bundle id via `NSWorkspace`.
+- Global hotkey toggle using a permission-free approach if possible, likely Carbon `RegisterEventHotKey`.
+
+### Deferred from v0.1
+
+- Keyboard shortcut actions, because synthetic events likely require Accessibility.
+- Shell command actions, because they expand the security and warning surface.
+- Global text insertion.
+- Dictionary/spell correction autocomplete.
+- Full SwiftUI settings editor.
+- Multi-display, notch, Stage Manager, and all-Spaces perfection.
 
 ### Nice to have
 
-- SwiftUI settings window.
+- Static snippet/fallback phrase chips that do not read or inject text.
 - Shortcuts.app action runner.
 - Emoji suggestions.
 - Clipboard history suggestions.

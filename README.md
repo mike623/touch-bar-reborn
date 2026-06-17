@@ -8,12 +8,13 @@ The goal is not to depend on Apple's old private Touch Bar simulator internals. 
 
 Touch Bar Reborn gives every Mac a programmable software command strip:
 
+- reshapes itself per app using foreground-app profiles
+- avoids Apple private internals and hidden keylogging
 - dock it to the top or bottom of the screen
 - toggle it from the menu bar or a global shortcut
 - show app-specific buttons and suggestions
-- provide text completions, snippets, emoji, and corrections
-- run Shortcuts, shell commands, URLs, scripts, and keyboard shortcuts
-- optionally expose developer tools for previewing Touch Bar-like controls
+- run safe first actions such as opening URLs and launching apps
+- later: snippets, Shortcuts, shell commands, keyboard shortcuts, and developer preview tooling
 
 ## Why this scope
 

@@ -2,6 +2,7 @@ import AppKit
 import SwiftUI
 
 @main
+@MainActor
 final class TouchBarRebornApp: NSObject, NSApplicationDelegate {
     private var statusItem: NSStatusItem?
     private var stripWindow: NSWindow?

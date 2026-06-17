@@ -12,6 +12,10 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "TouchBarReborn"
+        ),
+        .testTarget(
+            name: "TouchBarRebornTests",
+            dependencies: ["TouchBarReborn"]
         )
     ]
 )
